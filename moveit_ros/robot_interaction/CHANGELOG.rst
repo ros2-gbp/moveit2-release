@@ -2,42 +2,24 @@
 Changelog for package moveit_ros_robot_interaction
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-2.15.3 (2026-11-18)
+2.12.5 (2026-12-31)
+-------------------
+* Replace all moveit.ros.org to moveit.ai (`#3674 <https://github.com/moveit/moveit2/issues/3674>`_)
+* Contributors: Ladislav Škvarka
+
+2.12.4 (2025-12-05)
 -------------------
 
-2.15.2 (2026-09-16)
--------------------
-* Fix clang-tidy issues
-* Contributors: Robert Haschke
-
-2.15.1 (2026-08-29)
+2.12.3 (2025-04-15)
 -------------------
 
-2.15.0 (2026-08-12)
+2.12.2 (2025-02-15)
 -------------------
-* docs: Updated remaining links from moveit.ros.org to moveit.ai (`#3740 <https://github.com/moveit/moveit2/issues/3740>`_)
-* Remove use of ament_target_dependencies: Take 2 (`#3726 <https://github.com/moveit/moveit2/issues/3726>`_)
-  ament_target_dependencies is replaced by exported CMake targets. Downstream
-  packages should link the namespaced targets (e.g. moveit_ros_planning::moveit_ros_planning).
-* Fix deprecations in image_common and tf2_ros (`#3567 <https://github.com/moveit/moveit2/issues/3567>`_)
-* Contributors: Nathan Brooks, Shivam Maurya
+* Update deprecated tf2 imports from .h to .hpp (`#3197 <https://github.com/ros-planning/moveit2/issues/3197>`_) (`#3200 <https://github.com/ros-planning/moveit2/issues/3200>`_)
+* Contributors: Sebastian Castro, mergify[bot]
 
-2.14.1 (2025-09-09)
+2.12.1 (2024-12-18)
 -------------------
-
-2.14.0 (2025-06-13)
--------------------
-
-2.13.2 (2025-04-16)
--------------------
-
-2.13.1 (2025-04-15)
--------------------
-
-2.13.0 (2025-02-15)
--------------------
-* Update deprecated tf2 imports from .h to .hpp (`#3197 <https://github.com/ros-planning/moveit2/issues/3197>`_)
-* Contributors: Sebastian Castro
 
 2.12.0 (2024-11-29)
 -------------------

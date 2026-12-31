@@ -16,17 +16,19 @@ target_include_directories(
 include(GenerateExportHeader)
 generate_export_header(moveit_collision_detection)
 
-target_link_libraries(
+ament_target_dependencies(
   moveit_collision_detection
-  eigen_stl_containers::eigen_stl_containers
-  pluginlib::pluginlib
-  rclcpp::rclcpp
-  urdf::urdf
-  urdfdom::urdf_parser
-  srdfdom::srdfdom
-  ${visualization_msgs_TARGETS}
-  tf2_eigen::tf2_eigen
-  geometric_shapes::geometric_shapes
+  eigen_stl_containers
+  pluginlib
+  rclcpp
+  rmw_implementation
+  urdf
+  urdfdom
+  urdfdom_headers
+  srdfdom
+  visualization_msgs
+  tf2_eigen
+  geometric_shapes
   octomap)
 target_include_directories(
   moveit_collision_detection BEFORE

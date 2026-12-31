@@ -9,15 +9,15 @@ on:
   merge_group:
   push:
     branches:
-      - main
+      - jazzy
 
 jobs:
   pre-commit:
     name: Format
     runs-on: ubuntu-22.04
     steps:
-    - uses: actions/checkout@v7
-    - uses: actions/setup-python@v7
+    - uses: actions/checkout@v4
+    - uses: actions/setup-python@v5
       with:
         python-version: '3.14'
     - name: Install clang-format-14

@@ -7,17 +7,18 @@ target_include_directories(
   PUBLIC $<BUILD_INTERFACE:${CMAKE_CURRENT_BINARY_DIR}>)
 set_target_properties(moveit_trajectory_execution_manager
                       PROPERTIES VERSION "${${PROJECT_NAME}_VERSION}")
-target_link_libraries(
+ament_target_dependencies(
   moveit_trajectory_execution_manager
-  moveit_planning_scene_monitor
-  moveit_core::moveit_core
-  moveit_ros_occupancy_map_monitor::moveit_ros_occupancy_map_monitor
-  rclcpp::rclcpp
-  pluginlib::pluginlib
-  ${std_msgs_TARGETS}
-  ${sensor_msgs_TARGETS}
-  ${moveit_msgs_TARGETS}
-  tf2_eigen::tf2_eigen)
+  moveit_core
+  moveit_ros_occupancy_map_monitor
+  rclcpp
+  pluginlib
+  std_msgs
+  sensor_msgs
+  moveit_msgs
+  tf2_eigen)
+target_link_libraries(moveit_trajectory_execution_manager
+                      moveit_planning_scene_monitor)
 
 install(DIRECTORY include/ DESTINATION include/moveit_ros_planning)
 install(
@@ -38,4 +39,12 @@ if(CATKIN_ENABLE_TESTING)
   # test/test_execution_manager.test test/test_execution_manager.cpp)
   # target_link_libraries(test_execution_manager
   # moveit_trajectory_execution_manager ${catkin_LIBRARIES} ${Boost_LIBRARIES})
+endif()
+
+if(BUILD_TESTING)
+  find_package(ament_cmake_gtest REQUIRED)
+  ament_add_gtest(test_trajectory_execution_manager_lifecycle
+                  test/test_trajectory_execution_manager_lifecycle.cpp)
+  target_link_libraries(test_trajectory_execution_manager_lifecycle
+                        moveit_trajectory_execution_manager)
 endif()

@@ -2,41 +2,22 @@
 Changelog for package moveit_configs_utils
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-2.15.3 (2026-11-18)
+2.12.5 (2026-12-31)
 -------------------
-* Change email address associated with maintainer (`#3673 <https://github.com/moveit/moveit2/issues/3673>`_)
-* Contributors: David V. Lu!!
+* Give the controller spawners a parameter file (`#3851 <https://github.com/moveit/moveit2/issues/3851>`_) (`#3869 <https://github.com/moveit/moveit2/issues/3869>`_)
+* Contributors: Claude Opus 5, Nathan Brooks
 
-2.15.2 (2026-09-16)
--------------------
-* Give the controller spawners a parameter file (`#3851 <https://github.com/moveit/moveit2/issues/3851>`_)
-* Contributors: Nathan Brooks
-
-2.15.1 (2026-08-29)
+2.12.4 (2025-12-05)
 -------------------
 
-2.15.0 (2026-08-12)
+2.12.3 (2025-04-15)
 -------------------
-* fix setuptools deprecation (`#3540 <https://github.com/moveit/moveit2/issues/3540>`_)
-* Contributors: mosfet80
-
-2.14.1 (2025-09-09)
--------------------
-* Update pre-commit-config (`#2805 <https://github.com/moveit/moveit2/issues/2805>`_)
-* Contributors: mosfet80
-
-2.14.0 (2025-06-13)
--------------------
-
-2.13.2 (2025-04-16)
--------------------
-
-2.13.1 (2025-04-15)
--------------------
-* Update ompl_defaults.yaml to not have an invalid AnytimePathShortening configuration (`#3374 <https://github.com/ros-planning/moveit2/issues/3374>`_)
+* Update ompl_defaults.yaml to not have an invalid AnytimePathShortening configuration (`#3374 <https://github.com/ros-planning/moveit2/issues/3374>`_) (`#3376 <https://github.com/ros-planning/moveit2/issues/3376>`_)
 * Contributors: Stephanie Eng
+2.12.2 (2025-02-15)
+-------------------
 
-2.13.0 (2025-02-15)
+2.12.1 (2024-12-18)
 -------------------
 
 2.12.0 (2024-11-29)

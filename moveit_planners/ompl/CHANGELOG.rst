@@ -2,48 +2,24 @@
 Changelog for package moveit_planners_ompl
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-2.15.3 (2026-11-18)
+2.12.5 (2026-12-31)
 -------------------
-* remove unused boost-filesystem (`#3644 <https://github.com/moveit/moveit2/issues/3644>`_)
-* Contributors: Michael Carlstrom
+* Replace shared_ptr unique checks (backport `#3793 <https://github.com/moveit/moveit2/issues/3793>`_) (`#3890 <https://github.com/moveit/moveit2/issues/3890>`_)
+* Replace all moveit.ros.org to moveit.ai (`#3674 <https://github.com/moveit/moveit2/issues/3674>`_)
+* Contributors: Daisuke Nishimatsu, Ladislav Škvarka, Tobias Fischer
 
-2.15.2 (2026-09-16)
+2.12.4 (2025-12-05)
 -------------------
-* Fix clang-tidy issues
-* Contributors: Robert Haschke
+* Update ompl_interface with latest version of OMPL (`#2994 <https://github.com/moveit/moveit2/issues/2994>`_) (`#3600 <https://github.com/moveit/moveit2/issues/3600>`_)
+* [OMPL] also check constraints in StateValidityCallback (`#3586 <https://github.com/moveit/moveit2/issues/3586>`_) (`#3611 <https://github.com/moveit/moveit2/issues/3611>`_)
 
-2.15.1 (2026-08-29)
--------------------
-* Fix CI on Ubuntu 26.04 (`#3818 <https://github.com/moveit/moveit2/issues/3818>`_)
-* Avoid using deprecated FindBoost.cmake module
-* Contributors: Robert Haschke
-
-2.15.0 (2026-08-12)
--------------------
-* resolute: add explicit <cstdint> / <fstream> includes for GCC 15 (`#3754 <https://github.com/moveit/moveit2/issues/3754>`_)
-* Replace shared_ptr::unique() checks (`#3793 <https://github.com/moveit/moveit2/issues/3793>`_)
-* docs: Updated remaining links from moveit.ros.org to moveit.ai (`#3740 <https://github.com/moveit/moveit2/issues/3740>`_)
-* Remove use of ament_target_dependencies: Take 2 (`#3726 <https://github.com/moveit/moveit2/issues/3726>`_)
-  ament_target_dependencies is replaced by exported CMake targets. Downstream
-  packages should link the namespaced targets (e.g. moveit_ros_planning::moveit_ros_planning).
-* CMake: remove boost system (`#3727 <https://github.com/moveit/moveit2/issues/3727>`_)
-* [OMPL] also check constraints in StateValidityCallback (`#3586 <https://github.com/moveit/moveit2/issues/3586>`_)
-* Update ompl_interface with latest version of OMPL (`#2994 <https://github.com/moveit/moveit2/issues/2994>`_)
-* Contributors: Guilhem Saurel, Marq Rasmussen, Matthijs van der Burgh, Nathan Brooks, Shivam Maurya, Tobias Fischer
-
-2.14.1 (2025-09-09)
+2.12.3 (2025-04-15)
 -------------------
 
-2.14.0 (2025-06-13)
+2.12.2 (2025-02-15)
 -------------------
 
-2.13.2 (2025-04-16)
--------------------
-
-2.13.1 (2025-04-15)
--------------------
-
-2.13.0 (2025-02-15)
+2.12.1 (2024-12-18)
 -------------------
 
 2.12.0 (2024-11-29)

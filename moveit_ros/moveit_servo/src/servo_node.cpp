@@ -39,7 +39,6 @@
  */
 
 #if __has_include(<realtime_tools/realtime_helpers.hpp>)
-#include <cstdint>
 #include <realtime_tools/realtime_helpers.hpp>
 #else
 #include <realtime_tools/thread_priority.hpp>
@@ -347,10 +346,6 @@ void ServoNode::servoLoop()
          convertClockType(planning_scene_monitor_->getLastUpdateTime(), servo_node_start.get_clock_type()))
   {
     RCLCPP_INFO(node_->get_logger(), "Waiting for planning scene monitor to receive robot state update.");
-    rclcpp::sleep_for(std::chrono::seconds(1));
-  }
-  {
-    RCLCPP_INFO(node_->get_logger(), "Waiting to receive robot state update.");
     rclcpp::sleep_for(std::chrono::seconds(1));
   }
   KinematicState current_state = servo_->getCurrentRobotState(true /* block for current robot state */);

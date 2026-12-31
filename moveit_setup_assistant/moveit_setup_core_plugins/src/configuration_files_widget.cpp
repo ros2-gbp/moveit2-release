@@ -44,7 +44,7 @@
 #include <QProgressBar>
 #include <QPushButton>
 #include <QPushButton>
-#include <QRegularExpression>
+#include <QRegExp>
 #include <QSplitter>
 #include <QVBoxLayout>
 

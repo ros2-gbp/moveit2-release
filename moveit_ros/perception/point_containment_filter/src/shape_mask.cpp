@@ -94,9 +94,7 @@ point_containment_filter::ShapeHandle point_containment_filter::ShapeMask::addSh
     used_handles_[next_handle_] = insert_op.first;
   }
   else
-  {
     return 0;
-  }
 
   ShapeHandle ret = next_handle_;
   const std::size_t sz = min_handle_ + bodies_.size() + 1;
@@ -125,9 +123,7 @@ void point_containment_filter::ShapeMask::removeShape(ShapeHandle handle)
     min_handle_ = handle;
   }
   else
-  {
     RCLCPP_ERROR(getLogger(), "Unable to remove shape handle %u", handle);
-  }
 }
 
 void point_containment_filter::ShapeMask::maskContainment(const sensor_msgs::msg::PointCloud2& data_in,

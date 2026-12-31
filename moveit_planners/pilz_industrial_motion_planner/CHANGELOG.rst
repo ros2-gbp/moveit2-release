@@ -2,58 +2,31 @@
 Changelog for package pilz_industrial_motion_planner
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-2.15.3 (2026-11-18)
+2.12.5 (2026-12-31)
 -------------------
-* Small code-readability improvements (`#3765 <https://github.com/moveit/moveit2/issues/3765>`_)
-* Contributors: Gaël Écorchard
+* Small code-readability improvements (`#3765 <https://github.com/moveit/moveit2/issues/3765>`_) (`#3926 <https://github.com/moveit/moveit2/issues/3926>`_)
+* Replace all moveit.ros.org to moveit.ai (`#3674 <https://github.com/moveit/moveit2/issues/3674>`_)
+* Contributors: Gaël Écorchard, Ladislav Škvarka
 
-2.15.2 (2026-09-16)
--------------------
-* Cleanup boost dependencies
-* Fix clang-tidy issues
-* Contributors: Robert Haschke
-
-2.15.1 (2026-08-29)
--------------------
-* Fix CI on Ubuntu 26.04 (`#3818 <https://github.com/moveit/moveit2/issues/3818>`_)
-* Avoid using deprecated FindBoost.cmake module
-* Contributors: Robert Haschke
-
-2.15.0 (2026-08-12)
--------------------
-* resolute: add explicit <cstdint> / <fstream> includes for GCC 15 (`#3754 <https://github.com/moveit/moveit2/issues/3754>`_)
-* resolute: GCC 15 / C++20 / rviz API build fixes, and octomap -Werror=cpp suppression (`#3760 <https://github.com/moveit/moveit2/issues/3760>`_)
-* docs: Updated remaining links from moveit.ros.org to moveit.ai (`#3740 <https://github.com/moveit/moveit2/issues/3740>`_)
-* Remove use of ament_target_dependencies: Take 2 (`#3726 <https://github.com/moveit/moveit2/issues/3726>`_)
-  ament_target_dependencies is replaced by exported CMake targets. Downstream
-  packages should link the namespaced targets (e.g. moveit_ros_planning::moveit_ros_planning).
-* [macOS] Fix compilation and linking issues in MoveIt2 (`#3631 <https://github.com/moveit/moveit2/issues/3631>`_)
-* use offset in polyline (`#3632 <https://github.com/moveit/moveit2/issues/3632>`_)
-* Feature: New POLYLINE command in Pilz planner for space trajectory generation (`#3610 <https://github.com/moveit/moveit2/issues/3610>`_)
-* Contributors: Aiman Taher Abdulmwala Haidar, Dhruv Patel, Nathan Brooks, Shivam Maurya, Stephanie Eng
-
-2.14.1 (2025-09-09)
+2.12.4 (2025-12-05)
 -------------------
 
-2.14.0 (2025-06-13)
+2.12.3 (2025-04-15)
 -------------------
-
-2.13.2 (2025-04-16)
--------------------
-
-2.13.1 (2025-04-15)
--------------------
-* Ports moveit1 `#3689 <https://github.com/ros-planning/moveit/issues/3689>`_ (`#3357 <https://github.com/ros-planning/moveit2/issues/3357>`_)
+* Ports moveit1 `#3689 <https://github.com/ros-planning/moveit/issues/3689>`_ (`#3357 <https://github.com/ros-planning/moveit2/issues/3357>`_) (`#3365 <https://github.com/ros-planning/moveit/issues/3365>`_)
   * Publish planning scene while planning (`#3689 <https://github.com/ros-planning/moveit/issues/3689>`_)
 * Contributors: Mark Johnson
 
-2.13.0 (2025-02-15)
+2.12.2 (2025-02-15)
 -------------------
-* Update includes for generate_parameter_library 0.4.0 (`#3255 <https://github.com/ros-planning/moveit2/issues/3255>`_)
-* pilz_industrial_motion_planner: Use tf2::fromMsg instead of tf2::convert (`#3219 <https://github.com/ros-planning/moveit2/issues/3219>`_)
-* Use ! in place of not keyword for Pilz and CHOMP planners (`#3217 <https://github.com/ros-planning/moveit2/issues/3217>`_)
-* Update deprecated tf2 imports from .h to .hpp (`#3197 <https://github.com/ros-planning/moveit2/issues/3197>`_)
-* Contributors: Sebastian Castro, Silvio Traversaro
+* Update includes for generate_parameter_library 0.4.0 (`#3255 <https://github.com/ros-planning/moveit2/issues/3255>`_) (`#3258 <https://github.com/ros-planning/moveit2/issues/3258>`_)
+* pilz_industrial_motion_planner: Use tf2::fromMsg instead of tf2::convert (`#3219 <https://github.com/ros-planning/moveit2/issues/3219>`_) (`#3224 <https://github.com/ros-planning/moveit2/issues/3224>`_)
+* Use ! in place of not keyword for Pilz and CHOMP planners (`#3217 <https://github.com/ros-planning/moveit2/issues/3217>`_) (`#3222 <https://github.com/ros-planning/moveit2/issues/3222>`_)
+* Update deprecated tf2 imports from .h to .hpp (`#3197 <https://github.com/ros-planning/moveit2/issues/3197>`_) (`#3200 <https://github.com/ros-planning/moveit2/issues/3200>`_)
+* Contributors: Sebastian Castro, Silvio Traversaro, mergify[bot]
+
+2.12.1 (2024-12-18)
+-------------------
 
 2.12.0 (2024-11-29)
 -------------------

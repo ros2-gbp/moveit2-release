@@ -11,14 +11,16 @@ target_include_directories(
   moveit_kinematics_base PUBLIC $<BUILD_INTERFACE:${CMAKE_CURRENT_BINARY_DIR}>
 )# for this library
 
-target_link_libraries(
+# This line ensures that messages are built before the library is built
+ament_target_dependencies(
   moveit_kinematics_base
-  rclcpp::rclcpp
-  urdf::urdf
-  srdfdom::srdfdom
-  ${moveit_msgs_TARGETS}
-  geometric_shapes::geometric_shapes
-  ${geometry_msgs_TARGETS})
+  rclcpp
+  urdf
+  urdfdom_headers
+  srdfdom
+  moveit_msgs
+  geometric_shapes
+  geometry_msgs)
 
 install(DIRECTORY include/ DESTINATION include/moveit_core)
 install(FILES ${CMAKE_CURRENT_BINARY_DIR}/moveit_kinematics_base_export.h

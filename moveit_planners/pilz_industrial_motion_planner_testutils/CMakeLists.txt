@@ -12,7 +12,7 @@ find_package(moveit_msgs REQUIRED)
 find_package(tf2_eigen REQUIRED)
 find_package(eigen3_cmake_module REQUIRED)
 find_package(Eigen3 REQUIRED)
-find_package(Boost CONFIG REQUIRED COMPONENTS)
+find_package(Boost REQUIRED COMPONENTS)
 
 # ##############################################################################
 # Build ##
@@ -29,14 +29,15 @@ add_library(
   src/robotconfiguration.cpp src/sequence.cpp src/xml_testdata_loader.cpp)
 
 # Specify libraries to link a library or executable target against
-target_link_libraries(
+ament_target_dependencies(
   pilz_industrial_motion_planner_testutils
-  Boost::headers
-  Eigen3::Eigen
-  rclcpp::rclcpp
-  moveit_core::moveit_core
-  ${moveit_msgs_TARGETS}
-  tf2_eigen::tf2_eigen)
+  Boost
+  Eigen3
+  eigen3_cmake_module
+  rclcpp
+  moveit_core
+  moveit_msgs
+  tf2_eigen)
 
 # ##############################################################################
 # Install ##

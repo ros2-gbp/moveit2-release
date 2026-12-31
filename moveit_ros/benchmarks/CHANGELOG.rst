@@ -2,44 +2,23 @@
 Changelog for package moveit_ros_benchmarks
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-2.15.3 (2026-11-18)
+2.12.5 (2026-12-31)
 -------------------
-* remove unused boost-filesystem (`#3644 <https://github.com/moveit/moveit2/issues/3644>`_)
-* Contributors: Michael Carlstrom
+* Fix moveit_ros_benchmarks compile fail (backport `#3593 <https://github.com/moveit/moveit2/issues/3593>`_) (`#3916 <https://github.com/moveit/moveit2/issues/3916>`_)
+* moveit_ros_benchmarks: Drop use of C++20 and go back to just use C++17 (backport `#3509 <https://github.com/moveit/moveit2/issues/3509>`_) (`#4081 <https://github.com/moveit/moveit2/issues/4081>`_)
+* Replace all moveit.ros.org to moveit.ai (`#3674 <https://github.com/moveit/moveit2/issues/3674>`_)
+* Contributors: Claude Code, Isaac Saito, Ladislav Škvarka, mosfet80, Nathan Brooks, Silvio Traversaro
 
-2.15.2 (2026-09-16)
--------------------
-* Fix clang-tidy issues
-* Contributors: Robert Haschke
-
-2.15.1 (2026-08-29)
--------------------
-* Fix CI on Ubuntu 26.04 (`#3818 <https://github.com/moveit/moveit2/issues/3818>`_)
-* Avoid using deprecated FindBoost.cmake module
-* Contributors: Robert Haschke
-
-2.15.0 (2026-08-12)
--------------------
-* docs: Updated remaining links from moveit.ros.org to moveit.ai (`#3740 <https://github.com/moveit/moveit2/issues/3740>`_)
-* Remove use of ament_target_dependencies: Take 2 (`#3726 <https://github.com/moveit/moveit2/issues/3726>`_)
-  ament_target_dependencies is replaced by exported CMake targets. Downstream
-  packages should link the namespaced targets (e.g. moveit_ros_planning::moveit_ros_planning).
-* (rolling)  Fix moveit_ros_benchmarks compile fail (`#3593 <https://github.com/moveit/moveit2/issues/3593>`_)
-* Contributors: Nathan Brooks, Shivam Maurya, mosfet80
-
-2.14.1 (2025-09-09)
+2.12.4 (2025-12-05)
 -------------------
 
-2.14.0 (2025-06-13)
+2.12.3 (2025-04-15)
 -------------------
 
-2.13.2 (2025-04-16)
+2.12.2 (2025-02-15)
 -------------------
 
-2.13.1 (2025-04-15)
--------------------
-
-2.13.0 (2025-02-15)
+2.12.1 (2024-12-18)
 -------------------
 
 2.12.0 (2024-11-29)

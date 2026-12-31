@@ -2,41 +2,25 @@
 Changelog for package moveit_planners_stomp
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-2.15.3 (2026-11-18)
+2.12.5 (2026-12-31)
 -------------------
 
-2.15.2 (2026-09-16)
+2.12.4 (2025-12-05)
 -------------------
 
-2.15.1 (2026-08-29)
+2.12.3 (2025-04-15)
 -------------------
-
-2.15.0 (2026-08-12)
--------------------
-* Remove use of ament_target_dependencies: Take 2 (`#3726 <https://github.com/moveit/moveit2/issues/3726>`_)
-  ament_target_dependencies is replaced by exported CMake targets. Downstream
-  packages should link the namespaced targets (e.g. moveit_ros_planning::moveit_ros_planning).
-* Contributors: Nathan Brooks
-
-2.14.1 (2025-09-09)
--------------------
-
-2.14.0 (2025-06-13)
--------------------
-
-2.13.2 (2025-04-16)
--------------------
-
-2.13.1 (2025-04-15)
--------------------
-* Add `stomp` target link to `moveit_planners_stomp` tests (`#3437 <https://github.com/ros-planning/moveit2/issues/3437>`_)
+* Add `stomp` target link to `moveit_planners_stomp` tests (`#3437 <https://github.com/ros-planning/moveit2/issues/3437>`_) (`#3438 <https://github.com/ros-planning/moveit2/issues/3438>`_)
 * Contributors: Bckempa
 
-2.13.0 (2025-02-15)
+2.12.2 (2025-02-15)
 -------------------
-* Update includes for generate_parameter_library 0.4.0 (`#3255 <https://github.com/ros-planning/moveit2/issues/3255>`_)
-* Fix passing different types to std::min in cost_functions.hpp (`#3244 <https://github.com/ros-planning/moveit2/issues/3244>`_)
-* Contributors: Sebastian Castro, Silvio Traversaro
+* Update includes for generate_parameter_library 0.4.0 (`#3255 <https://github.com/ros-planning/moveit2/issues/3255>`_) (`#3258 <https://github.com/ros-planning/moveit2/issues/3258>`_)
+* Fix passing different types to std::min in cost_functions.hpp (`#3244 <https://github.com/ros-planning/moveit2/issues/3244>`_) (`#3245 <https://github.com/ros-planning/moveit2/issues/3245>`_)
+* Contributors: Sebastian Castro, Silvio Traversaro, mergify[bot]
+
+2.12.1 (2024-12-18)
+-------------------
 
 2.12.0 (2024-11-29)
 -------------------

@@ -27,7 +27,6 @@
  * POSSIBILITY OF SUCH DAMAGE.
  */
 
-#include <cstdint>
 #include <ogre_helpers/mesh_shape.hpp>
 
 #include <OgreMesh.h>
@@ -130,14 +129,10 @@ void MeshShape::endTriangles()
       offset_node_->attachObject(entity_);
     }
     else
-    {
       RVIZ_COMMON_LOG_ERROR("Unable to construct triangle mesh");
-    }
   }
   else
-  {
     RVIZ_COMMON_LOG_ERROR("No triangles added");
-  }
 }
 
 void MeshShape::clear()

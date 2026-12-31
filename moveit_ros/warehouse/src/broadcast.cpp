@@ -34,7 +34,6 @@
 
 /* Author: Ioan Sucan */
 
-#include <cstdint>
 #include <moveit/warehouse/planning_scene_storage.hpp>
 #include <moveit/warehouse/constraints_storage.hpp>
 #include <moveit/warehouse/state_storage.hpp>
@@ -43,7 +42,7 @@
 #include <boost/program_options/options_description.hpp>
 #include <boost/program_options/parsers.hpp>
 #include <boost/program_options/variables_map.hpp>
-#include <rclcpp/executors/single_threaded_executor.hpp>
+#include <rclcpp/executors/static_single_threaded_executor.hpp>
 #include <rclcpp/logger.hpp>
 #include <rclcpp/logging.hpp>
 #include <rclcpp/node.hpp>
@@ -119,10 +118,10 @@ int main(int argc, char** argv)
   if (!conn->connect())
     return 1;
 
-  rclcpp::executors::SingleThreadedExecutor executor;
+  rclcpp::executors::StaticSingleThreadedExecutor executor;
   executor.add_node(node);
 
-  rclcpp::WallRate rate(static_cast<int64_t>(delay) * 1000ms);
+  rclcpp::Rate rate(static_cast<int64_t>(delay) * 1000ms);
 
   // publish the scene
   if (vm.count("scene"))

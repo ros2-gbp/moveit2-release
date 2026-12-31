@@ -39,7 +39,6 @@
 #include <memory>
 #include <functional>
 #include <pluginlib/class_loader.hpp>
-#include <rclcpp/executors/single_threaded_executor.hpp>
 #include <rclcpp/rclcpp.hpp>
 #include <tf2_eigen/tf2_eigen.hpp>
 
@@ -64,6 +63,7 @@ rclcpp::Logger getLogger()
 const std::string ROBOT_DESCRIPTION_PARAM = "robot_description";
 const double DEFAULT_SEARCH_DISCRETIZATION = 0.01f;
 const double EXPECTED_SUCCESS_RATE = 0.8;
+static const std::string UNDEFINED = "<undefined>";
 
 // As loading of parameters is quite slow, we share them across all tests
 class SharedData
@@ -403,9 +403,7 @@ TEST_F(KinematicsTest, randomWalkIK)
     auto pub = node_->create_publisher<moveit_msgs::msg::DisplayTrajectory>("display_random_walk", 1);
     traj.getRobotTrajectoryMsg(msg.trajectory[0]);
     pub->publish(msg);
-    rclcpp::executors::SingleThreadedExecutor executor;
-    executor.add_node(node_);
-    executor.spin_some();
+    rclcpp::spin_some(node_);
   }
 }
 

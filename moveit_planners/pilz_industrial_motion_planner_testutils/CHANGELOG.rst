@@ -2,43 +2,22 @@
 Changelog for package pilz_industrial_motion_planner_testutils
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-2.15.3 (2026-11-18)
+2.12.5 (2026-12-31)
 -------------------
-* Fix broken image link in pilz testutils README (`#3791 <https://github.com/moveit/moveit2/issues/3791>`_)
-* Contributors: Ismet Vahidzade
+* Fix broken image link in pilz testutils README (`#3791 <https://github.com/moveit/moveit2/issues/3791>`_) (`#3858 <https://github.com/moveit/moveit2/issues/3858>`_)
+* Replace all moveit.ros.org to moveit.ai (`#3674 <https://github.com/moveit/moveit2/issues/3674>`_)
+* Contributors: Ismet Vahidzade, ismetvahidzade986-sketch, Ladislav Škvarka
 
-2.15.2 (2026-09-16)
--------------------
-* Fix clang-tidy issues
-* Contributors: Robert Haschke
-
-2.15.1 (2026-08-29)
--------------------
-* Fix CI on Ubuntu 26.04 (`#3818 <https://github.com/moveit/moveit2/issues/3818>`_)
-* Avoid using deprecated FindBoost.cmake module
-* Contributors: Robert Haschke
-
-2.15.0 (2026-08-12)
--------------------
-* docs: Updated remaining links from moveit.ros.org to moveit.ai (`#3740 <https://github.com/moveit/moveit2/issues/3740>`_)
-* Remove use of ament_target_dependencies: Take 2 (`#3726 <https://github.com/moveit/moveit2/issues/3726>`_)
-  ament_target_dependencies is replaced by exported CMake targets. Downstream
-  packages should link the namespaced targets (e.g. moveit_ros_planning::moveit_ros_planning).
-* Contributors: Nathan Brooks, Shivam Maurya
-
-2.14.1 (2025-09-09)
+2.12.4 (2025-12-05)
 -------------------
 
-2.14.0 (2025-06-13)
+2.12.3 (2025-04-15)
 -------------------
 
-2.13.2 (2025-04-16)
+2.12.2 (2025-02-15)
 -------------------
 
-2.13.1 (2025-04-15)
--------------------
-
-2.13.0 (2025-02-15)
+2.12.1 (2024-12-18)
 -------------------
 
 2.12.0 (2024-11-29)

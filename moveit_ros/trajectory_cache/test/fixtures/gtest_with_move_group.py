@@ -40,7 +40,7 @@ def generate_test_description():
         package="tf2_ros",
         executable="static_transform_publisher",
         output="log",
-        arguments=["--frame-id", "world", "--child-frame-id", "panda_link0"],
+        arguments=["0.0", "0.0", "0.0", "0.0", "0.0", "0.0", "world", "panda_link0"],
     )
 
     robot_state_publisher = Node(
@@ -104,7 +104,6 @@ def generate_test_description():
         ],
         output="log",
     )
-
     gtest_node = Node(
         executable=PathJoinSubstitution(
             [

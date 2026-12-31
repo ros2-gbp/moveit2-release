@@ -2,10 +2,7 @@ generate_parameter_library(planning_pipeline_parameters
                            res/planning_pipeline_parameters.yaml)
 
 add_library(moveit_planning_pipeline SHARED src/planning_pipeline.cpp)
-target_link_libraries(
-  moveit_planning_pipeline planning_pipeline_parameters
-  moveit_core::moveit_core ${moveit_msgs_TARGETS} rclcpp::rclcpp
-  pluginlib::pluginlib)
+target_link_libraries(moveit_planning_pipeline planning_pipeline_parameters)
 include(GenerateExportHeader)
 generate_export_header(moveit_planning_pipeline)
 target_include_directories(
@@ -13,6 +10,9 @@ target_include_directories(
   PUBLIC $<BUILD_INTERFACE:${CMAKE_CURRENT_BINARY_DIR}>)
 set_target_properties(moveit_planning_pipeline
                       PROPERTIES VERSION "${${PROJECT_NAME}_VERSION}")
+
+ament_target_dependencies(moveit_planning_pipeline moveit_core moveit_msgs
+                          rclcpp pluginlib)
 
 if(BUILD_TESTING)
   find_package(ament_cmake_gtest REQUIRED)
@@ -22,8 +22,8 @@ if(BUILD_TESTING)
   target_include_directories(
     moveit_pipeline_test_plugins
     PUBLIC $<BUILD_INTERFACE:${CMAKE_CURRENT_BINARY_DIR}>)
-  target_link_libraries(moveit_pipeline_test_plugins moveit_core::moveit_core
-                        rclcpp::rclcpp pluginlib::pluginlib)
+  ament_target_dependencies(moveit_pipeline_test_plugins moveit_core rclcpp
+                            pluginlib)
   set_target_properties(moveit_pipeline_test_plugins
                         PROPERTIES VERSION "${${PROJECT_NAME}_VERSION}")
 
@@ -33,10 +33,9 @@ if(BUILD_TESTING)
   target_include_directories(
     moveit_planning_pipeline_test
     PUBLIC $<BUILD_INTERFACE:${CMAKE_CURRENT_BINARY_DIR}>)
-  target_link_libraries(
-    moveit_planning_pipeline_test moveit_planning_pipeline
-    moveit_core::moveit_core ${moveit_msgs_TARGETS} rclcpp::rclcpp
-    pluginlib::pluginlib)
+  ament_target_dependencies(moveit_planning_pipeline_test moveit_core
+                            moveit_msgs rclcpp pluginlib)
+  target_link_libraries(moveit_planning_pipeline_test moveit_planning_pipeline)
 
   install(
     TARGETS moveit_pipeline_test_plugins
